@@ -17,5 +17,5 @@
 **Prevention:** Restrict who can change firewall rules (admin rights only) and review rule changes.
 
 **Screenshots:**
-![Port 443 blocked](../)
-![Port 443 fixed](../443-fiexed.png)
+![Port 443 blocked](../443-blocked.png)
+![Port 443 fixed](../443-fixed.png)
